@@ -1,6 +1,6 @@
 # Study archive
 
-Choose a topic, answer its question, then check your reasoning against a public reference. Existing notes remain in their original locations.
+These are starter questions for an evolving study archive. Choose a topic, answer its question, then check your reasoning against a public reference. The prompts do not constitute a complete study guide or exam question bank. Existing notes remain in their original locations.
 
 - [Fundamentals](00-Fundamentals/README.md)
 - [Reconnaissance](01-Reconnaissance/README.md)
